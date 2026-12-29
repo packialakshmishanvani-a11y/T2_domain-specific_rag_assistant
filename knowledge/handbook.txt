@@ -1,0 +1,7 @@
+Internship Knowledge Base
+
+Applications must be submitted through the official internship portal.
+
+A project report should include the problem statement, methodology, implementation, testing, results and conclusion.
+
+If a question is not covered by approved documents, ask the program coordinator rather than guessing.
